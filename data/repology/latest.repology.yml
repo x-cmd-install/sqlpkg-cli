@@ -56,6 +56,17 @@
     - pbsds@hotmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: sqlpkg-cli
+  visiblename: sqlpkg-cli
+  version: 0.2.3
+  origversion: null
+  status: newest
+  summary: SQLite package manager
+  maintainers:
+    - pbsds@hotmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: sqlpkg-cli
   visiblename: sqlpkg-cli
